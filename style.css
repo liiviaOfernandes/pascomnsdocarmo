@@ -1,0 +1,79 @@
+@font-face {
+  font-family: Cinzel;
+  src: url("Fontes/Cinzel/Cinzel-VariableFont_wght.ttf")
+}
+@font-face {
+  font-family: Montserrat;
+  src: url("Fontes/Montserrat/Montserrat-VariableFont_wght.ttf")
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("imagens/fundo.png");
+  background-size: cover;
+  
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  height: 90vh; /* Define a altura para ocupar 100% da altura da tela */
+}
+
+/* Estilos para os iframes */
+iframe {
+  border-radius: 0px; /* Adiciona borda redonda */
+  margin: 0; /* Adiciona margem para separar os iframes */
+  height: 95vh;
+  width: 90vh;
+  background-color: rgb(22, 17, 17);
+}
+h1{
+  color: #734443;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: Cinzel;
+  margin: 1rem;
+  margin-bottom: 1.5rem;
+  
+}
+/* Estilos específicos para cada h2 (Site 1, Site 2, Site 3) */
+h2 {
+  color: #734443; 
+  text-transform: uppercase;
+  font-family: Montserrat;
+  text-align: center;
+  font-size: 1rem;
+  margin: 0.5cm;
+  
+}
+
+/* Estilos específicos para o container dos iframes */
+.iframe-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Estilos para o fundo do iframe container */
+#iframe-container {
+  padding: 20px; /* Adiciona um espaçamento interno ao container dos iframes */
+}
+
+.cam1{
+  background-color: rgba(202, 182, 141, 0.37);
+  border-radius: 15px;
+}
+.cam2{
+  background-color: rgba(202, 182, 141, 0.37);
+  border-radius: 15px;
+}
+.cam3{
+  background-color: rgba(202, 182, 141, 0.37);
+  border-radius: 15px;
+
+}
